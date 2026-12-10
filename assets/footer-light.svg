@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="FenoKingTR Footer">
+  <defs>
+    <linearGradient id="foot-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#f8f8fa"/>
+      <stop offset="100%" stop-color="#fff1f2"/>
+    </linearGradient>
+    <linearGradient id="foot-top-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e4e4e7" stop-opacity="0.3"/>
+      <stop offset="50%" stop-color="#e11d48" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="72" rx="12" fill="url(#foot-light)" stroke="#e4e4e7" stroke-width="1"/>
+  <rect x="24" y="0.5" width="1152" height="2" fill="url(#foot-top-light)"/>
+  <circle cx="34" cy="36" r="4" fill="#e11d48"/>
+  <text x="50" y="40" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="13" font-weight="600" fill="#111114">FenoKingTR</text>
+  <text x="152" y="40" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12" fill="#71717a">— Built with Obsidian &amp; Crimson discipline.</text>
+  <text x="1166" y="40" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12" fill="#be123c">fenokingtr.xyz</text>
+</svg>

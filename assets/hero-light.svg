@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Bedrettin Kökcü — FenoKingTR | Full-Stack Developer">
+  <defs>
+    <linearGradient id="bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#f8f8fa"/>
+      <stop offset="100%" stop-color="#fff1f2"/>
+    </linearGradient>
+    <radialGradient id="crimson-glow-light" cx="88%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#e11d48" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crimson-bar-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e"/>
+      <stop offset="50%" stop-color="#e11d48"/>
+      <stop offset="100%" stop-color="#be123c"/>
+    </linearGradient>
+    <linearGradient id="accent-line-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e11d48"/>
+      <stop offset="45%" stop-color="#f43f5e" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#e4e4e7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="dot-grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#d4d4d8" opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg-light)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#dot-grid-light)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#crimson-glow-light)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="15.25" fill="none" stroke="#e4e4e7" stroke-width="1.5"/>
+
+  <rect x="36" y="42" width="4" height="236" rx="2" fill="url(#crimson-bar-light)"/>
+
+  <!-- Right Obsidian Terminal Accent Card -->
+  <g transform="translate(918, 46)">
+    <rect x="0" y="0" width="236" height="228" rx="12" fill="#111114" stroke="#27272a" stroke-width="1.2"/>
+    <rect x="0" y="0" width="236" height="34" rx="12" fill="#17171c"/>
+    <rect x="0" y="22" width="236" height="12" fill="#17171c"/>
+    <line x1="0" y1="34" x2="236" y2="34" stroke="#27272a" stroke-width="1"/>
+    <circle cx="18" cy="17" r="4.5" fill="#e11d48"/>
+    <circle cx="33" cy="17" r="4.5" fill="#52525b"/>
+    <circle cx="48" cy="17" r="4.5" fill="#3f3f46"/>
+    <text x="218" y="21" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11" fill="#a1a1aa">profile.ts</text>
+
+    <text x="18" y="62" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12" fill="#fb7185">const</text>
+    <text x="61" y="62" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12" fill="#f4f4f6">dev = {</text>
+
+    <text x="30" y="86" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11.5" fill="#71717a">alias:</text>
+    <text x="80" y="86" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11.5" fill="#e4e4e7">"FenoKingTR",</text>
+
+    <text x="30" y="108" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11.5" fill="#71717a">focus:</text>
+    <text x="80" y="108" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11.5" fill="#e4e4e7">"Full-Stack",</text>
+
+    <text x="30" y="130" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11.5" fill="#71717a">theme:</text>
+    <text x="80" y="130" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11.5" fill="#fb7185">"Obsidian",</text>
+
+    <text x="30" y="152" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11.5" fill="#71717a">stack:</text>
+    <text x="80" y="152" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11.5" fill="#e4e4e7">["TS", "Node",</text>
+    <text x="80" y="172" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11.5" fill="#e4e4e7"> "React", "AI"]</text>
+
+    <text x="18" y="196" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12" fill="#f4f4f6">};</text>
+
+    <rect x="18" y="206" width="200" height="4" rx="2" fill="#27272a"/>
+    <rect x="18" y="206" width="132" height="4" rx="2" fill="#e11d48"/>
+  </g>
+
+  <g transform="translate(64, 46)">
+    <rect x="0" y="0" width="248" height="28" rx="14" fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
+    <circle cx="16" cy="14" r="4" fill="#10b981"/>
+    <text x="29" y="18" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8" fill="#52525b">SYSTEM ONLINE · FENOKINGTR</text>
+  </g>
+
+  <text x="64" y="138" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#111114">
+    Bedrettin Kökcü
+  </text>
+
+  <rect x="64" y="158" width="420" height="2.5" rx="1.25" fill="url(#accent-line-light)"/>
+
+  <text x="64" y="196" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="20" font-weight="500" fill="#3f3f46">
+    Full-Stack Developer building real-time platforms, AI bots &amp; self-hosted tools
+  </text>
+
+  <g transform="translate(64, 224)" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12" font-weight="500">
+    <rect x="0" y="0" width="152" height="32" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="76" y="20" text-anchor="middle" fill="#be123c">Real-Time Systems</text>
+
+    <rect x="164" y="0" width="138" height="32" rx="8" fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
+    <text x="233" y="20" text-anchor="middle" fill="#27272a">AI Automation</text>
+
+    <rect x="314" y="0" width="142" height="32" rx="8" fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
+    <text x="385" y="20" text-anchor="middle" fill="#27272a">Web &amp; PWA Apps</text>
+
+    <rect x="468" y="0" width="128" height="32" rx="8" fill="#ffffff" stroke="#e4e4e7" stroke-width="1"/>
+    <text x="532" y="20" text-anchor="middle" fill="#27272a">CLI &amp; DevOps</text>
+  </g>
+
+  <text x="64" y="284" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, monospace" font-size="12" fill="#71717a">
+    github.com/fenokingtr  ·  fenokingtr.xyz  ·  Obsidian &amp; Crimson
+  </text>
+</svg>
